@@ -1,0 +1,20 @@
+/* Change background color of links on hover */
+.navbar-nav .nav-link:hover {
+    background-color: #f39c12; /* Warm orange */
+    color: #fff !important;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+/* Ensure images in carousel don't overflow */
+.carousel-item img {
+    object-fit: cover;
+    height: 500px;
+}
+
+/* Card hover effect for better UX */
+.card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
